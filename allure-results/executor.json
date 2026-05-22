@@ -1,0 +1,7 @@
+{
+  "name": "Local Execution",
+  "type": "manual",
+  "url": "http://localhost",
+  "buildName": "Test Run",
+  "buildOrder": 1
+}
